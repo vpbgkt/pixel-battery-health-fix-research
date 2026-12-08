@@ -1,0 +1,21 @@
+# ---- Firmware, images, binaries: never commit (download from Google / Magisk yourself) ----
+*.zip
+*.img
+*.apk
+*.tgz
+*.tar
+*.gz
+platform-tools/
+
+# ---- Personal data: EEPROM dumps, logs and notes contain phone/battery serial numbers ----
+private/
+backups/
+*.bin
+
+# ---- Python / editor noise ----
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
